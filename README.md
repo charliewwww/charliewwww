@@ -15,7 +15,7 @@ I come from a day-to-day software engineering background (~1.5 years shipping fe
 
 ### Recent Production Work *(Closed Source)*
 - **On-Premise Bilingual Email Classification & Hybrid RAG:** Built, shipped to production (Sep 2026), and actively maintain a locally hosted email classification system — **>83% F1 across 33 subject-matter classes** and **>97% language accuracy on noisy real-world bilingual emails**, guided by run-statistics evaluation loops and local model/inference-engine benchmarking.
-- **Enterprise Security Remediation:** Cleared all critical and high-severity findings across **20+ enterprise repositories** across **Aqua** (container scanning), **Black Duck** (SCA), and **Fortify** (SAST), using AI coding agents to assist with test generation and dependency upgrades.
+- **Enterprise Security Remediation:** Cleared all critical and high-severity findings across **15+ enterprise repositories** across **Aqua** (container scanning), **Black Duck** (SCA), and **Fortify** (SAST), using AI coding agents to assist with test generation and dependency upgrades.
 
 ---
 
