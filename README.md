@@ -14,18 +14,17 @@ I come from a day-to-day software engineering background (~1.5 years shipping fe
 | **[DESK](https://github.com/charliewwww/desk-news)** | Zero-dependency, local-first bilingual (`EN / 繁體中文`) magazine news front page with deterministic geo-affinity ranking, URL/image normalization, and a grounded plain-language summary schema. | `Python stdlib` · `HTML / CSS` |
 
 ### Recent Production Work *(Closed Source)*
-- **On-Premise Bilingual Email Classification & Hybrid RAG:** Built, shipped to production (Sep 2026), and actively maintain a locally hosted email triage system for a Hong Kong government department — **>84% F1 across 33 subject-matter classes** and **>94% accuracy on email-nature prediction**, guided by run-statistics evaluation loops and local model/inference-engine benchmarking.
-- **Enterprise Security Remediation:** Cleared all critical and high-severity findings across **20+ repositories** for a major Hong Kong NGO across **Aqua** (container scanning), **Black Duck** (SCA), and **Fortify** (SAST), using AI agents to assist with test generation and dependency upgrades.
+- **On-Premise Bilingual Email Classification & Hybrid RAG:** Built, shipped to production (Sep 2026), and actively maintain a locally hosted email classification system — **>83% F1 across 33 subject-matter classes** and **>97% language accuracy on noisy real-world bilingual emails**, guided by run-statistics evaluation loops and local model/inference-engine benchmarking.
+- **Enterprise Security Remediation:** Cleared all critical and high-severity findings across **20+ enterprise repositories** across **Aqua** (container scanning), **Black Duck** (SCA), and **Fortify** (SAST), using AI coding agents to assist with test generation and dependency upgrades.
 
 ---
 
 ### Core Stack
 
-- **Languages:** Python, TypeScript / JavaScript, SQL, Java
 - **Applied AI & Evals:** Hybrid RAG (sparse + dense retrieval), On-Premise Model Deployment, Multi-Class Text Classification, LangGraph, ChromaDB, Ollama / OpenRouter, LLM-as-Judge & Point-in-Time Evaluation
-- **Backend & Infra:** FastAPI, Pydantic v2, SQLAlchemy (async), PostgreSQL, SQLite (WAL), Docker, GitLab CI/CD
+- **Engineering & Infra:** Python, TypeScript / JavaScript, Docker, GitLab CI/CD, FastAPI, SQLAlchemy, PostgreSQL / SQLite (WAL)
 - **Security Tooling:** Aqua, Black Duck (SCA), Fortify (SAST)
-- **Spoken Languages:** Cantonese (native) · English (professional) · Mandarin (business) · Japanese (elementary)
+- **Spoken Languages:** Cantonese (native) · English (professional) · Mandarin (business)
 
 ---
 
