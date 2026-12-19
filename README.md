@@ -13,9 +13,7 @@ I come from a day-to-day software engineering background (~1.5 years shipping fe
 | **[MarketPulse](https://github.com/charliewwww/Financial_analysis_fyp)** | Multi-agent financial intelligence & evaluation platform — 4 specialist LangGraph analysts, ticker-scoped ChromaDB RAG, server-side parallel batch engine (`24` model slots / `512` I/O threads), numerical anti-hallucination validator, and point-in-time US (`SPY`) & HK (`.HK` / `^HSI`) outcome resolution. | `Python` · `FastAPI` · `Next.js 16` · `LangGraph` · `ChromaDB` · `SQLAlchemy` |
 | **[DESK](https://github.com/charliewwww/desk-news)** | Zero-dependency, local-first bilingual (`EN / 繁體中文`) magazine news front page with deterministic geo-affinity ranking, URL/image normalization, and a grounded plain-language summary schema. | `Python stdlib` · `HTML / CSS` |
 
-### Recent Production Work *(Closed Source)*
-- **On-Premise Bilingual Email Classification & Hybrid RAG:** Built, shipped to production (Sep 2026), and actively maintain a locally hosted email classification system — **>83% F1 across 33 subject-matter classes** and **>97% language accuracy on noisy real-world bilingual emails**, guided by run-statistics evaluation loops and local model/inference-engine benchmarking.
-- **Enterprise Security Remediation:** Cleared all critical and high-severity findings across **15+ enterprise repositories** across **Aqua** (container scanning), **Black Duck** (SCA), and **Fortify** (SAST), using AI coding agents to assist with test generation and dependency upgrades.
+
 
 ---
 
