@@ -6,14 +6,15 @@ I come from a day-to-day software engineering background (~1.5 years shipping fe
 
 ---
 
-### Selected Public Projects
+### Featured Project
 
-| Project | What It Does | Stack |
-| --- | --- | --- |
-| **[MarketPulse](https://github.com/charliewwww/Financial_analysis_fyp)** | Multi-agent financial intelligence & evaluation platform — 4 specialist LangGraph analysts, ticker-scoped ChromaDB RAG, server-side parallel batch engine (`24` model slots / `512` I/O threads), numerical anti-hallucination validator, and point-in-time US (`SPY`) & HK (`.HK` / `^HSI`) outcome resolution. | `Python` · `FastAPI` · `Next.js 16` · `LangGraph` · `ChromaDB` · `SQLAlchemy` |
-| **[DESK](https://github.com/charliewwww/desk-news)** | Zero-dependency, local-first bilingual (`EN / 繁體中文`) magazine news front page with deterministic geo-affinity ranking, URL/image normalization, and a grounded plain-language summary schema. | `Python stdlib` · `HTML / CSS` |
+**[MarketPulse](https://github.com/charliewwww/Financial_analysis_fyp)** — Multi-agent financial intelligence & evaluation platform for US (`SPY`) and HKEX (`.HK` / `^HSI`) equities:
 
+- 4 specialist LangGraph analysts, ticker-scoped hybrid RAG + filing citations, numerical anti-hallucination validator, and a zero-lookahead 5-day outcome verification ledger.
+- Full local `$0.00` Ollama parity with FastAPI + Next.js 16 workflows (60-second US/HKEX commute brief, structured Stage-2 tear-sheet dossiers, HKEX board-lot trade planner & journal).
+- **Stack:** `Python` · `FastAPI` · `Next.js 16` · `LangGraph` · `ChromaDB` · `SQLAlchemy`
 
+> **Side utility:** **[DESK](https://github.com/charliewwww/desk-news)** ([live demo](https://charliewwww.github.io/desk-news/)) — a lightweight, zero-dependency Python stdlib bilingual (`EN / 繁體中文`) local news front page with deterministic regional ranking and an optional local-LLM summary pass.
 
 ---
 
