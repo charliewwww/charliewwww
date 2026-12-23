@@ -15,6 +15,8 @@ I come from a day-to-day software engineering background (~1.5 years shipping fe
 - **Stack:** `Python` · `FastAPI` · `Next.js 16` · `LangGraph` · `ChromaDB` · `SQLAlchemy`
 
 > **Side utility:** **[DESK](https://github.com/charliewwww/desk-news)** ([live demo](https://charliewwww.github.io/desk-news/)) — a lightweight, zero-dependency Python stdlib bilingual (`EN / 繁體中文`) local news front page with deterministic regional ranking and an optional local-LLM summary pass.
+>
+> **Architecture experiment:** **[Super Agent Orchestrator](https://github.com/charliewwww/super-agent-orchestrator)** — a self-hosted, least-privilege multi-tier AI orchestration HUD (FastAPI + SQLite FTS5 PageIndex RAG + pure-DOM strict-CSP UI) exploring parallel Git worktree workers, dual-lens validation, and human-in-the-loop approval gates.
 
 ---
 
